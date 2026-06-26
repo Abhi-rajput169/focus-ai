@@ -9,5 +9,8 @@ wheels/
 # Virtual environments
 .venv
 data
+<<<<<<< HEAD
 ".env" 
 ".env" 
+=======
+>>>>>>> 34c6f0b7c2cc858f521c2e37ee342d3bd2a5ccec

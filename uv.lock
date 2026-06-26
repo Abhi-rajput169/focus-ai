@@ -2,11 +2,17 @@ version = 1
 revision = 3
 requires-python = ">=3.12"
 resolution-markers = [
+<<<<<<< HEAD
     "python_full_version >= '3.14' and sys_platform == 'win32'",
     "python_full_version == '3.13.*' and sys_platform == 'win32'",
     "python_full_version < '3.13' and sys_platform == 'win32'",
     "python_full_version >= '3.14' and sys_platform != 'win32'",
     "python_full_version == '3.13.*' and sys_platform != 'win32'",
+=======
+    "python_full_version >= '3.13' and sys_platform == 'win32'",
+    "python_full_version < '3.13' and sys_platform == 'win32'",
+    "python_full_version >= '3.13' and sys_platform != 'win32'",
+>>>>>>> 34c6f0b7c2cc858f521c2e37ee342d3bd2a5ccec
     "python_full_version < '3.13' and sys_platform != 'win32'",
 ]
 
@@ -20,6 +26,7 @@ wheels = [
 ]
 
 [[package]]
+<<<<<<< HEAD
 name = "annotated-types"
 version = "0.7.0"
 source = { registry = "https://pypi.org/simple" }
@@ -42,6 +49,8 @@ wheels = [
 ]
 
 [[package]]
+=======
+>>>>>>> 34c6f0b7c2cc858f521c2e37ee342d3bd2a5ccec
 name = "attrs"
 version = "26.1.0"
 source = { registry = "https://pypi.org/simple" }
@@ -190,6 +199,7 @@ wheels = [
 ]
 
 [[package]]
+<<<<<<< HEAD
 name = "colorama"
 version = "0.4.6"
 source = { registry = "https://pypi.org/simple" }
@@ -199,6 +209,8 @@ wheels = [
 ]
 
 [[package]]
+=======
+>>>>>>> 34c6f0b7c2cc858f521c2e37ee342d3bd2a5ccec
 name = "comtypes"
 version = "1.4.16"
 source = { registry = "https://pypi.org/simple" }
@@ -274,6 +286,7 @@ wheels = [
 ]
 
 [[package]]
+<<<<<<< HEAD
 name = "cryptography"
 version = "49.0.0"
 source = { registry = "https://pypi.org/simple" }
@@ -324,6 +337,8 @@ wheels = [
 ]
 
 [[package]]
+=======
+>>>>>>> 34c6f0b7c2cc858f521c2e37ee342d3bd2a5ccec
 name = "cuda-bindings"
 version = "13.3.1"
 source = { registry = "https://pypi.org/simple" }
@@ -399,6 +414,7 @@ wheels = [
 ]
 
 [[package]]
+<<<<<<< HEAD
 name = "distro"
 version = "1.9.0"
 source = { registry = "https://pypi.org/simple" }
@@ -408,6 +424,8 @@ wheels = [
 ]
 
 [[package]]
+=======
+>>>>>>> 34c6f0b7c2cc858f521c2e37ee342d3bd2a5ccec
 name = "filelock"
 version = "3.29.3"
 source = { registry = "https://pypi.org/simple" }
@@ -429,6 +447,7 @@ name = "focus-ai"
 version = "0.1.0"
 source = { virtual = "." }
 dependencies = [
+<<<<<<< HEAD
     { name = "google-generativeai" },
     { name = "mediapipe" },
     { name = "openai" },
@@ -436,12 +455,19 @@ dependencies = [
     { name = "playsound" },
     { name = "pygame" },
     { name = "python-dotenv" },
+=======
+    { name = "mediapipe" },
+    { name = "opencv-python" },
+    { name = "playsound" },
+    { name = "pygame" },
+>>>>>>> 34c6f0b7c2cc858f521c2e37ee342d3bd2a5ccec
     { name = "pyttsx3" },
     { name = "ultralytics" },
 ]
 
 [package.metadata]
 requires-dist = [
+<<<<<<< HEAD
     { name = "google-generativeai", specifier = ">=0.8.6" },
     { name = "mediapipe", specifier = "==0.10.14" },
     { name = "openai", specifier = ">=2.41.1" },
@@ -449,6 +475,12 @@ requires-dist = [
     { name = "playsound", specifier = "==1.2.2" },
     { name = "pygame", specifier = ">=2.6.1" },
     { name = "python-dotenv", specifier = ">=1.2.2" },
+=======
+    { name = "mediapipe", specifier = "==0.10.14" },
+    { name = "opencv-python", specifier = ">=4.13.0.92" },
+    { name = "playsound", specifier = "==1.2.2" },
+    { name = "pygame", specifier = ">=2.6.1" },
+>>>>>>> 34c6f0b7c2cc858f521c2e37ee342d3bd2a5ccec
     { name = "pyttsx3", specifier = ">=2.99" },
     { name = "ultralytics", specifier = ">=8.4.65" },
 ]
@@ -504,6 +536,7 @@ wheels = [
 ]
 
 [[package]]
+<<<<<<< HEAD
 name = "google-ai-generativelanguage"
 version = "0.6.15"
 source = { registry = "https://pypi.org/simple" }
@@ -752,6 +785,8 @@ wheels = [
 ]
 
 [[package]]
+=======
+>>>>>>> 34c6f0b7c2cc858f521c2e37ee342d3bd2a5ccec
 name = "idna"
 version = "3.18"
 source = { registry = "https://pypi.org/simple" }
@@ -819,6 +854,7 @@ wheels = [
 ]
 
 [[package]]
+<<<<<<< HEAD
 name = "jiter"
 version = "0.15.0"
 source = { registry = "https://pypi.org/simple" }
@@ -891,6 +927,8 @@ wheels = [
 ]
 
 [[package]]
+=======
+>>>>>>> 34c6f0b7c2cc858f521c2e37ee342d3bd2a5ccec
 name = "kiwisolver"
 version = "1.5.0"
 source = { registry = "https://pypi.org/simple" }
@@ -1385,6 +1423,7 @@ wheels = [
 ]
 
 [[package]]
+<<<<<<< HEAD
 name = "openai"
 version = "2.41.1"
 source = { registry = "https://pypi.org/simple" }
@@ -1404,6 +1443,8 @@ wheels = [
 ]
 
 [[package]]
+=======
+>>>>>>> 34c6f0b7c2cc858f521c2e37ee342d3bd2a5ccec
 name = "opencv-contrib-python"
 version = "4.13.0.92"
 source = { registry = "https://pypi.org/simple" }
@@ -1563,6 +1604,7 @@ wheels = [
 ]
 
 [[package]]
+<<<<<<< HEAD
 name = "proto-plus"
 version = "1.28.0"
 source = { registry = "https://pypi.org/simple" }
@@ -1575,6 +1617,8 @@ wheels = [
 ]
 
 [[package]]
+=======
+>>>>>>> 34c6f0b7c2cc858f521c2e37ee342d3bd2a5ccec
 name = "protobuf"
 version = "4.25.9"
 source = { registry = "https://pypi.org/simple" }
@@ -1617,6 +1661,7 @@ wheels = [
 ]
 
 [[package]]
+<<<<<<< HEAD
 name = "pyasn1"
 version = "0.6.3"
 source = { registry = "https://pypi.org/simple" }
@@ -1638,6 +1683,8 @@ wheels = [
 ]
 
 [[package]]
+=======
+>>>>>>> 34c6f0b7c2cc858f521c2e37ee342d3bd2a5ccec
 name = "pycparser"
 version = "3.0"
 source = { registry = "https://pypi.org/simple" }
@@ -1647,6 +1694,7 @@ wheels = [
 ]
 
 [[package]]
+<<<<<<< HEAD
 name = "pydantic"
 version = "2.13.4"
 source = { registry = "https://pypi.org/simple" }
@@ -1737,6 +1785,8 @@ wheels = [
 ]
 
 [[package]]
+=======
+>>>>>>> 34c6f0b7c2cc858f521c2e37ee342d3bd2a5ccec
 name = "pygame"
 version = "2.6.1"
 source = { registry = "https://pypi.org/simple" }
@@ -4674,6 +4724,7 @@ wheels = [
 ]
 
 [[package]]
+<<<<<<< HEAD
 name = "python-dotenv"
 version = "1.2.2"
 source = { registry = "https://pypi.org/simple" }
@@ -4683,6 +4734,8 @@ wheels = [
 ]
 
 [[package]]
+=======
+>>>>>>> 34c6f0b7c2cc858f521c2e37ee342d3bd2a5ccec
 name = "pyttsx3"
 version = "2.99"
 source = { registry = "https://pypi.org/simple" }
@@ -4857,6 +4910,7 @@ wheels = [
 ]
 
 [[package]]
+<<<<<<< HEAD
 name = "sniffio"
 version = "1.3.1"
 source = { registry = "https://pypi.org/simple" }
@@ -4866,6 +4920,8 @@ wheels = [
 ]
 
 [[package]]
+=======
+>>>>>>> 34c6f0b7c2cc858f521c2e37ee342d3bd2a5ccec
 name = "sounddevice"
 version = "0.5.5"
 source = { registry = "https://pypi.org/simple" }
@@ -4970,6 +5026,7 @@ wheels = [
 ]
 
 [[package]]
+<<<<<<< HEAD
 name = "tqdm"
 version = "4.68.2"
 source = { registry = "https://pypi.org/simple" }
@@ -4982,6 +5039,8 @@ wheels = [
 ]
 
 [[package]]
+=======
+>>>>>>> 34c6f0b7c2cc858f521c2e37ee342d3bd2a5ccec
 name = "triton"
 version = "3.7.0"
 source = { registry = "https://pypi.org/simple" }
@@ -5008,6 +5067,7 @@ wheels = [
 ]
 
 [[package]]
+<<<<<<< HEAD
 name = "typing-inspection"
 version = "0.4.2"
 source = { registry = "https://pypi.org/simple" }
@@ -5020,6 +5080,8 @@ wheels = [
 ]
 
 [[package]]
+=======
+>>>>>>> 34c6f0b7c2cc858f521c2e37ee342d3bd2a5ccec
 name = "ultralytics"
 version = "8.4.65"
 source = { registry = "https://pypi.org/simple" }
@@ -5056,6 +5118,7 @@ wheels = [
 ]
 
 [[package]]
+<<<<<<< HEAD
 name = "uritemplate"
 version = "4.2.0"
 source = { registry = "https://pypi.org/simple" }
@@ -5065,6 +5128,8 @@ wheels = [
 ]
 
 [[package]]
+=======
+>>>>>>> 34c6f0b7c2cc858f521c2e37ee342d3bd2a5ccec
 name = "urllib3"
 version = "2.7.0"
 source = { registry = "https://pypi.org/simple" }

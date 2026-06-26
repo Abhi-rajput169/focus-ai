@@ -1,13 +1,20 @@
 import cv2
 from ultralytics import YOLO
 import pygame
+<<<<<<< HEAD
 import time
+=======
+>>>>>>> 34c6f0b7c2cc858f521c2e37ee342d3bd2a5ccec
 import mediapipe as mp
 from backend.productivity_tracker import ProductivityTracker
 from backend.report_saver import save_report
 from backend.focus_agent import FocusAgent
 from backend.voice_agent import speak
+<<<<<<< HEAD
 from backend.llm_agent import generate_ai_feedback
+=======
+
+>>>>>>> 34c6f0b7c2cc858f521c2e37ee342d3bd2a5ccec
 # pygame sound init
 pygame.mixer.init()
 # YOLO model load
@@ -23,9 +30,12 @@ face_detector = mp_face_detection.FaceDetection(
 
 tracker = ProductivityTracker()
 last_message = ""
+<<<<<<< HEAD
 last_llm_time = time.time()
 
 llm_feedback = ""
+=======
+>>>>>>> 34c6f0b7c2cc858f521c2e37ee342d3bd2a5ccec
 agent = FocusAgent()
 alert_played = False
 # webcam start
@@ -90,7 +100,11 @@ while True:
                 # label
                 cv2.putText(
                     frame,
+<<<<<<< HEAD
                     "PHONE DETECTED",
+=======
+                    "PHONE DETECTED 😭",
+>>>>>>> 34c6f0b7c2cc858f521c2e37ee342d3bd2a5ccec
                     (x1, y1 - 10),
                     cv2.FONT_HERSHEY_SIMPLEX,
                     0.8,
@@ -103,7 +117,11 @@ while True:
 
         cv2.putText(
             frame,
+<<<<<<< HEAD
             "PUT YOUR PHONE AWAY ",
+=======
+            "PUT YOUR PHONE AWAY 😤",
+>>>>>>> 34c6f0b7c2cc858f521c2e37ee342d3bd2a5ccec
             (20, 50),
             cv2.FONT_HERSHEY_SIMPLEX,
             1,
@@ -134,6 +152,7 @@ while True:
 
     # productivity score
     score = tracker.get_productivity_score()
+<<<<<<< HEAD
     # generate LLM feedback every 30 sec
     current_time = time.time()
 
@@ -164,6 +183,8 @@ while True:
         speak(llm_feedback)
 
         last_llm_time = current_time
+=======
+>>>>>>> 34c6f0b7c2cc858f521c2e37ee342d3bd2a5ccec
 
     # agent analysis
     agent_message = agent.analyze(
@@ -222,6 +243,7 @@ while True:
         (255, 255, 255),
         2
     )
+<<<<<<< HEAD
     cv2.putText(
     frame,
     str(llm_feedback)[:60],
@@ -231,6 +253,8 @@ while True:
     (0, 255, 255),
     2
 )
+=======
+>>>>>>> 34c6f0b7c2cc858f521c2e37ee342d3bd2a5ccec
 
 
     # show frame
