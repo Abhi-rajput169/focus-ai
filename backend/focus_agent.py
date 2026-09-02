@@ -19,7 +19,7 @@ class FocusAgent:
 
             return (
                 "Very Low Focus! "
-                "Put your phone away"
+                
             )
 
         # too much phone usage

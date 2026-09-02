@@ -56,5 +56,5 @@ def generate_ai_feedback(
         print("LLM Error:", e)
 
         return (
-            "Stay focused and avoid distractions 😤"
+            "Stay focused and avoid distractions"
         )
